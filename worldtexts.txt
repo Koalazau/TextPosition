@@ -1,1 +1,7 @@
+-- WorldText Export
+-- Format: text,x,y,z
+-- You can share this file with others!
 
+testing,4076.48,4444.43,113.88
+testing,4109.10,4478.86,118.10
+testing,4103.96,4534.23,115.65
